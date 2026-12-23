@@ -1,10 +1,3 @@
-"""Look up the brand (Lab 1).
-
-brand.json is the brand as data: exact colors, fonts, and canvas sizes. The
-agent calls get_brand before it draws, so it uses the exact values. The
-brand_lint middleware checks every design against the same file.
-"""
-
 import json
 from pathlib import Path
 
